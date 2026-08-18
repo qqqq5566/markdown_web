@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>我的书架</title>
+  <link rel="stylesheet" href="lib/themes/vue.css">
+  <link rel="stylesheet" href="styles/custom.css">
+</head>
+<body>
+  <div id="app">加载中…</div>
+  <script>
+    window.$docsify = {
+      themeColor: '#a0522d',
+      auto2top: true,
+      plugins: []
+    };
+  </script>
+  <!-- auto-books.js 必须在 docsify.min.js 之前加载（它向 plugins 注册自己） -->
+  <script src="plugins/auto-books.js"></script>
+  <script src="lib/docsify.min.js"></script>
+</body>
+</html>
